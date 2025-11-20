@@ -1,0 +1,19 @@
+# abrir interprete
+
+source .venv/bin/activate
+
+# test
+python3
+print("Hola Ade, estás en el intérprete de Python")
+
+# ver el sheetnames
+from openpyxl import load_workbook
+wb = load_workbook("./tu_archivo.xlsx")
+print(wb.sheetnames)
+
+#salir
+exit()
+
+# ejecutar el estractor de images
+python extract_imagenes.py --excel ./extract2.xlsx --sheet "Existencias" --clave_column 4 --outdir ./imagenes
+

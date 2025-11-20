@@ -1,0 +1,9 @@
+# Ignorar toda la carpeta de imágenes
+imagenes/
+
+
+# Ignorar todos los .jpg .png y .xlsx en el proyecto
+*.jpg
+*.jpeg
+*.png
+*.xlsx
